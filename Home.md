@@ -27,3 +27,13 @@ You may want to check our other project to learn Blue Team related tasks such as
 and Threat Hunting through: https://eyehatemalwares.com
 
 PCAPEXTRACT: https://github.com/RAB301000001C3/PCAPEXTRACT
+
+# Foxtract.exe 
+
+![foxtract](https://user-images.githubusercontent.com/85085158/227180425-5be8035c-0692-4e8f-8284-02bfe2ee022c.png)
+
+# Foxtract.py
+
+![foxtract2](https://user-images.githubusercontent.com/85085158/227180448-f46054fd-79a5-4026-9488-06901a032d47.png)
+
+
